@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - RuCOPING</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            /* match main stylesheet */
+            background-color: #F1E3F3;
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            background-color: #792EB2;
+            color: white;
+            height: 100vh;
+            padding-top: 20px;
+            position: fixed;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+        }
+
+        .sidebar a:hover {
+            background-color: #2B6CB0;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 220px;
+            padding: 20px;
+            width: 100%;
+        }
+
+        header {
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: #484041;
+            margin: 0;
+        }
+
+        .dashboard-section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .dashboard-section h2 {
+            color: #792EB2;
+            margin-top: 0;
+        }
+
+        .card {
+            border: 1px solid #D3D3D3;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            margin-right: 8px;
+            font-size: 14px;
+        }
+
+        .approve {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .reject {
+            background-color: #B22222;
+            color: white;
+        }
+
+        .respond {
+            background-color: #2B6CB0;
+            color: white;
+        }
+
+        textarea {
+            width: 100%;
+            margin-top: 10px;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #CCC;
+        }
+
+        .appointment-item {
+            padding: 10px;
+            border-bottom: 1px solid #EEE;
+        }
+
+        .appointment-item:last-child {
+            border-bottom: none;
+        }
+
+        .date {
+            font-weight: bold;
+            color: #2B6CB0;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>RUCoping Admin Panel</h2>
+    <a href="admin-dashboard.html">Dashboard</a>
+    <a href="admin-testimonials.html">Pending Testimonials</a>
+    <a href="admin-reports.html">Sexual Assault Reports</a>
+    <a href="admin-appointments.html">Appointments</a>
+    <a href="admin-stats.html">Statistics</a>
+    <a href="Login.html">Logout</a>
+</div>
+
+<!-- Main Content -->
+<div class="main-content">
+
+<header>
+    <h1>Admin Dashboard</h1>
+</header>
+
+<div class="dashboard-section">
+    <h2>Pending Testimonials</h2>
+
+    <div class="card">
+        <p><strong>Anonymous</strong> - 2nd Year</p>
+        <p>"The site helped me during a very stressful time."</p>
+        <button class="btn approve">Approve</button>
+        <button class="btn reject">Reject</button>
+    </div>
+</div>
+
+<div class="dashboard-section">
+    <h2>New Sexual Assault Reports</h2>
+
+    <div class="card">
+        <p><strong>Report ID:</strong> #SA1023</p>
+        <p><strong>Date:</strong> 15 May 2026</p>
+        <p>Description: The individual pressured me repeatedly despite saying no.</p>
+
+        <h4>Send Response</h4>
+        <textarea rows="3" placeholder="Type response..."></textarea><br><br>
+        <button class="btn respond">Send Response</button>
+    </div>
+</div>
+
+<div class="dashboard-section">
+    <h2>Upcoming Appointments</h2>
+
+    <div class="appointment-item">
+        <span class="date">16 May 2026 - 09:00</span>
+        <p>Student ID: 204578 | Counselling Session</p>
+    </div>
+
+    <div class="appointment-item">
+        <span class="date">16 May 2026 - 13:30</span>
+        <p>Student ID: 208945 | Follow-up</p>
+    </div>
+
+    <div class="appointment-item">
+        <span class="date">17 May 2026 - 10:15</span>
+        <p>Student ID: 203456 | Trauma Support</p>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

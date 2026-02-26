@@ -1,0 +1,131 @@
+/*Global Reset and Performance*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg, #F1E3F3, #FFFFFF);
+    color: #484041;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/*Header and Navigation*/
+.header {
+    height: 80px;
+    width: 100%;
+    background-color: #792EB2;
+    border-bottom: 3px solid #66C3FF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #F1E3F3;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.home-btn {
+    color: #F1E3F3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h1 {
+    color: #792EB2;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+p {
+    color: #484041;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/*Review Section*/
+.review-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.review-card {
+    background-color: #FFFFFF;
+    border: 2px solid #D3D3D3;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    border-color: #66C3FF;
+}
+
+/*Text Styles*/
+.quote {
+    font-style: italic;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.student-tag {
+    font-weight: bold;
+    color: #792EB2;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+btn-review {
+    display: inline-block;
+    background-color: #53D8FB; 
+    color: #484041;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: 2px solid #66C3FF;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}s
+
+.btn-review:hover {
+    background-color: #66C3FF;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    color: #1A1A1A;
+}
+
+/*Footer*/
+.footer {
+    background-color: #484041;
+    text-align: center;
+    color: #F1E3F3;
+    padding: 40px;
+    margin-top: 40px;
+}

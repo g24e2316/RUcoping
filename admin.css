@@ -1,0 +1,185 @@
+/* ADMIN PAGES STYLESHEET */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F1E3F3;
+    display: flex;
+}
+
+:root {
+    --purple: #792EB2;
+    --dark-neutral: #484041;
+    --page-bg: #F1E3F3;
+    --blue-deep: #2B6CB0;
+    --blue-light: #66A3FF;
+}
+
+/* HEADER / BANNER */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: linear-gradient(90deg, var(--purple), #5a1990);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.header .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header .brand .logo {
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    font-size: 18px;
+}
+
+/* make room for fixed header: adjust sidebar and main */
+.sidebar {
+    top: 64px; /* push below fixed header */
+    height: calc(100vh - 64px);
+}
+
+.main {
+    margin-top: 64px; /* avoid being covered by header */
+}
+
+/* SIDEBAR STYLES */
+.sidebar {
+    width: 220px;
+    background-color: #792EB2;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+}
+
+.sidebar a:hover {
+    background-color: #2B6CB0;
+}
+
+.sidebar a:active {
+    background-color: var(--blue-light);
+}
+
+
+.main {
+    margin-left: 220px;
+    padding: 20px;
+    width: 100%;
+}
+
+h1 {
+    color: #484041;
+}
+
+
+/* CARD STYLES */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* BUTTON STYLES */
+.btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 6px;
+    font-size: 14px;
+}
+
+.approve {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.reject {
+    background-color: #B22222;
+    color: white;
+}
+.respond {
+            background-color: #2B6CB0;
+            color: white;
+        }
+
+.primary {
+    background-color: #2B6CB0;
+    color: white;
+}
+
+
+/* FORM STYLES */
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 4px;
+    border: 1px solid #CCC;
+}
+
+
+/* STAT BOX / STAT NUMBER */
+.stat-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.stat-number {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--purple);
+    background: #fff;
+    padding: 10px 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+/* Responsive adjustments: collapse sidebar on small screens and make header remain */
+@media (max-width: 900px) {
+    .sidebar {
+        position: fixed; /* keep it accessible for larger mobile designs */
+        left: 0;
+        transform: translateX(-100%);
+        transition: transform 0.25s ease-in-out;
+        z-index: 1100;
+        width: 220px;
+    }
+
+    /* when off-canvas is toggled we'll add a helper class `open` to .sidebar */
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .main {
+        margin-left: 0;
+    }
+}

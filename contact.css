@@ -1,0 +1,24 @@
+body{
+    background-color: #F1E3F3;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2{
+    text-align: center;
+    color: F1E3F3;
+    background-color: #792EB2;
+    padding: 3%;
+    margin: -30px -30px 30px -30px;
+}
+
+a{
+    display: inline-block;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #484041;
+}
+
+a:hover{
+    color: #792EB2;
+}

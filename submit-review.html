@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Submit Testimonial - RuCOPING</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+<style>
+
+/* ===== RESET ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F1E3F3;
+    color: #484041;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* ===== HEADER ===== */
+.header {
+    height: 80px;
+    width: 100%;
+    background-color: #792EB2;
+    border-bottom: 3px solid #66C3FF;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #F1E3F3;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* ===== CONTENT WRAPPER ===== */
+.container {
+    max-width: 700px;
+    margin: 50px auto 80px auto;
+    padding: 0 5%;
+}
+
+/* Slight shift right on large screens */
+@media (min-width: 992px) {
+    .container {
+        margin-left: 12%;
+    }
+}
+
+h2 {
+    color: #792EB2;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+/* ===== FORM ===== */
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 18px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(72,64,65,0.15);
+    border-radius: 6px;
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* ===== CHECKBOX FIX ===== */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+    margin-top: 3px;
+    transform: scale(1.2);
+}
+
+/* ===== BUTTON ===== */
+button {
+    background-color: #2B6CB0;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+button:hover {
+    opacity: 0.95;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .container {
+        margin: 40px auto;
+        padding: 0 6%;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .header {
+        height: 70px;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .container {
+        margin: 30px auto;
+        padding: 0 6%;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <h1 class="logo"><i class="fa-solid fa-spa"></i> RU Coping?</h1>
+</header>
+
+<div class="container">
+
+<h2>Share Your Testimonial</h2>
+<p>Your feedback helps other students feel supported. Submissions are reviewed before publishing.</p>
+
+<form action="submit_review.php" method="POST">
+
+    <label for="name">Your Name (optional):</label>
+    <input type="text" id="name" name="name">
+
+    <label for="year">Year of Study:</label>
+    <select id="year" name="year" required>
+        <option value="">-- Select Year --</option>
+        <option value="1st year student">1st Year</option>
+        <option value="2nd year student">2nd Year</option>
+        <option value="3rd year student">3rd Year</option>
+        <option value="4th year student">4th Year</option>
+        <option value="Postgraduate student">Postgraduate</option>
+    </select>
+
+    <label for="message">Your Experience:</label>
+    <textarea id="message" name="message" rows="6" required></textarea>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="consent" required>
+        <label for="consent">
+            I agree that my testimonial may be displayed publicly.
+        </label>
+    </div>
+
+    <button type="submit">Submit Testimonial</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

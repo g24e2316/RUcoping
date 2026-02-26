@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sexual Assault Self-Check - RuCOPING</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ 
+   <style>
+        body {
+    font-family: Arial, sans-serif;
+    background-color: #F1E3F3;
+    color: #484041;
+    margin: 0;          /* REMOVE default margin */
+}
+
+        nav {
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: #792EB2;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        /* Header */
+        .header {
+            height: 80px;
+            width: 100%;
+            background-color: #792EB2;
+            border-bottom: 3px solid #66C3FF;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 0 5%;
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: #F1E3F3;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 0; /* remove default h1 margin */
+        }
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+        h1, h2, h3 {
+            color: #792EB2;
+        }
+
+        .intro {
+            text-align: center;
+            color: #484041;
+            margin-bottom: 20px;
+        }
+
+        .question-group {
+            margin-bottom: 30px;
+        }
+
+        .question {
+            margin-bottom: 15px;
+        }
+
+        .answers {
+            margin-bottom: 5px;
+        }
+
+        hr {
+            margin: 30px 0;
+            border: 0;
+            height: 1px;
+            background: rgba(72,64,65,0.08);
+        }
+
+        ul {
+            margin-top: 10px;
+        }
+
+        .actions {
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            color: white;
+            margin: 10px 10px 10px 0;
+            border: none;
+            cursor: pointer;
+        }
+
+        .report-btn {
+            background-color: #B22222; 
+        }
+
+        .counsellor-btn {
+            background-color: #2B6CB0; 
+        }
+
+        .btn:hover {
+            opacity: 0.95;
+        }
+
+        .support-text {
+            color: #484041;
+            margin-top: 20px;
+        }
+
+
+        /* Tablets */
+@media (max-width: 768px) {
+
+    .header {
+        padding: 0 4%;
+    }
+
+    .content {
+        padding: 20px 4%;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    .answers {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+
+    .header {
+        height: 70px;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .content {
+        padding: 15px 5%;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    h3 {
+        font-size: 1.05rem;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <h1 class="logo"><i class="fa-solid fa-spa"></i>RU Coping?</h1>
+</header>
+<h1 style="text-align:center;">Sexual Assault Self-Check</h1>
+
+<p class="intro">
+    This checklist is private and not stored.  
+    Answer honestly and count how many times you select <strong>"Yes"</strong>.
+</p>
+
+<form>
+
+<div class="question-group">
+    <h3>Consent & Control</h3>
+
+    <div class="question">
+        <p>Did someone engage in sexual activity with you without your clear and enthusiastic consent?</p>
+        <div class="answers">
+            <input type="radio" name="q1"> Yes
+            <input type="radio" name="q1"> No
+        </div>
+    </div>
+
+    <div class="question">
+        <p>Did someone ignore you when you said “no”, “stop”, or expressed discomfort?</p>
+        <div class="answers">
+            <input type="radio" name="q2"> Yes
+            <input type="radio" name="q2"> No
+        </div>
+    </div>
+
+    <div class="question">
+        <p>Were you pressured, threatened, or manipulated into sexual activity?</p>
+        <div class="answers">
+            <input type="radio" name="q3"> Yes
+            <input type="radio" name="q3"> No
+        </div>
+    </div>
+</div>
+
+<hr>
+
+<div class="question-group">
+    <h3>Capacity to Consent</h3>
+
+    <div class="question">
+        <p>Were you intoxicated, asleep, unconscious, or otherwise unable to give consent?</p>
+        <div class="answers">
+            <input type="radio" name="q4"> Yes
+            <input type="radio" name="q4"> No
+        </div>
+    </div>
+
+    <div class="question">
+        <p>Did someone take advantage of your vulnerability or dependence?</p>
+        <div class="answers">
+            <input type="radio" name="q5"> Yes
+            <input type="radio" name="q5"> No
+        </div>
+    </div>
+</div>
+
+<hr>
+
+<div class="question-group">
+    <h3>After the Incident</h3>
+
+    <div class="question">
+        <p>Do you feel violated, confused, afraid, or unsure about what happened?</p>
+        <div class="answers">
+            <input type="radio" name="q6"> Yes
+            <input type="radio" name="q6"> No
+        </div>
+    </div>
+
+    <div class="question">
+        <p>Has the person blamed you or minimized what happened?</p>
+        <div class="answers">
+            <input type="radio" name="q7"> Yes
+            <input type="radio" name="q7"> No
+        </div>
+    </div>
+</div>
+
+<hr>
+
+<h2>Your Tally</h2>
+
+<p>Count how many times you selected <strong>"Yes"</strong>:</p>
+
+<ul>
+    <li><strong>0 Yes:</strong> The experience may not meet common definitions of sexual assault. However, if you feel uncomfortable, support is still available.</li>
+    <li><strong>1–2 Yes:</strong> Some concerning elements may be present. Speaking to a counsellor may help clarify your experience.</li>
+    <li><strong>3 or more Yes:</strong> Your experience strongly aligns with common definitions of sexual assault. What happened is not your fault.</li>
+</ul>
+
+<hr>
+
+<h2>Next Steps</h2>
+
+<p>If your tally suggests assault, you may choose to:</p>
+
+<div class="actions">
+    <a href="report-assault.html" class="btn report-btn">
+        Report the Incident
+    </a>
+
+    <a href="appointment.html" class="btn counsellor-btn">
+        Set Appointment with a Counsellor
+    </a>
+</div>
+
+<p class="support-text">
+    You are not alone. Support is available.  
+    If you are in immediate danger, please contact emergency services.
+</p>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Report Sexual Assault - RuCOPING</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+
+/* ===== RESET ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F1E3F3;
+    color: #484041;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* ===== HEADER ===== */
+.header {
+    height: 80px;
+    width: 100%;
+    background-color: #792EB2;
+    border-bottom: 3px solid #66C3FF;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 5%;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #F1E3F3;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* ===== CONTENT WRAPPER ===== */
+.container {
+    max-width: 700px;
+    margin: 40px auto 60px auto;
+    padding: 0 5%;
+}
+
+/* Slight move right */
+@media (min-width: 992px) {
+    .container {
+        margin-left: 12%;
+    }
+}
+
+h1 {
+    color: #792EB2;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 15px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(72,64,65,0.15);
+    border-radius: 6px;
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+/* ===== CHECKBOX FIX ===== */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+    margin-top: 3px;
+    transform: scale(1.2);
+}
+
+/* ===== BUTTON ===== */
+button {
+    background-color: #2B6CB0;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+button:hover {
+    opacity: 0.95;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .container {
+        margin: 30px auto;
+        padding: 0 6%;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .header {
+        height: 70px;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .container {
+        margin: 20px auto;
+        padding: 0 6%;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .checkbox-group {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header class="header">
+    <h1 class="logo"><i class="fa-solid fa-spa"></i>RU Coping?</h1>
+</header>
+
+<div class="container">
+
+<h1>Confidential Sexual Assault Report</h1>
+
+<p>
+If you are in immediate danger, please call emergency services.
+This form is confidential.
+</p>
+
+<form action="report_assault.php" method="POST">
+
+    <label for="anonymous">Would you like to remain anonymous?</label>
+    <select id="anonymous" name="anonymous" required>
+        <option value="">-- Select --</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+
+    <label for="date">Date of Incident (Optional):</label>
+    <input type="date" id="date" name="date">
+
+    <label for="location">Location of Incident (Optional):</label>
+    <input type="text" id="location" name="location">
+
+    <label for="description">Please describe what happened:</label>
+    <textarea id="description" name="description" rows="8" required></textarea>
+
+    <div class="checkbox-group">
+        <input type="checkbox" id="confirm" required>
+        <label for="confirm">
+            I confirm that the information provided is true to the best of my knowledge.
+        </label>
+    </div>
+
+    <button type="submit">Submit Report</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
