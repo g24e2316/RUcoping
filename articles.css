@@ -1,0 +1,230 @@
+/*Global Reset and Performance*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    min-height: 100%;
+}
+
+body {
+    background: linear-gradient(180deg, #66C3FF, #792EB2);
+    color: #484041;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/*Header and Navigation*/
+.header {
+    height: 80px;
+    width: 100%;
+    background-color: #792EB2;
+    border-bottom: 3px solid #66C3FF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #F1E3F3;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.home-btn {
+    color: #F1E3F3;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.hamburger span{
+    height: 3px;
+    width: 100%;
+    background-color: #F1E3F3;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.menu-nav {
+    position: fixed;
+    top: 80px;
+    right: -100%;
+    width: 250px;
+    height: 100vh;
+    background-color: #792EB2;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    transition: 0.4s ease;
+    border-left: 3px solid #66C3FF;
+}
+
+.menu-nav a {
+    color: #F1E3F3;
+    text-decoration: none;
+    padding: 15px;
+    font-weight: bold;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.menu-toggle:checked ~ .menu-nav {
+    right: 0;
+}
+
+.intro {
+    width: 100%;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.intro-overlay{
+    background-color: rgba(241, 227, 243, 0.85);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 3px solid #792EB2;
+    max-width: 800px
+}
+
+/*Main Content*/
+.content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 60px, 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.topics a{
+    display: inline-block;
+    color: #484041;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.topics a:hover {
+    background-color: #66C3FF;
+}
+
+.intro h1 {
+    color: #792EB2;
+}
+
+.intro p {
+    color: #484041;
+}
+
+.card {
+    background-color: #F1E3F3;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+    color: #792EB2;
+    border-bottom: 2px solid #d9d8da;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+#HIV-Image-container, #PrEP-Image-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+img {
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+/*SOS Button*/
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(178, 34, 34, 0.8);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(178, 34, 34, 0.6);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(178, 34, 34, 0);
+    }
+}
+
+.button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #B22222;
+    color: #FFFFFF;
+    padding: 15px 25px;
+    border-radius: 50px;
+    z-index: 9999;
+    font-weight: bold;
+    text-decoration: none;
+    animation: pulse 2s infinite;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.fa-solid.fa-triangle-exclamation {
+    color: #FFFFFF;
+}
+
+.footer {
+    background-color: #484041;
+    text-align: center;
+    color: #F1E3F3;
+    padding: 40px;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 80%;
+        text-align: center;
+    }
+
+    section {
+        margin: 20px;
+    }
+}
