@@ -16,14 +16,15 @@
             <div class="logo-text"><a  href="index.html" class="logo"><i class="fa-solid fa-spa"></i>RuCOPING</a></div>
         
         <nav>
+                <!--<a><i class="fa-solid fa-envelope no-notification"></i></a>
+                <a><i class="fa-solid fa-envelope-open-text notification"></i></a>-->      <!--i will come back to this feature-->
+
                 <a href="index.html">Home</a>
                 <a href="aboutme.html">About Us</a>
-                <a href="contact.html">Contact</a>
                 <a href="Login.html">Login</a>
                 <div class="dropdown">
                     <div class="dropbtn"><i class="fa-solid fa-bars"></i></div>
                     <div class="dropdown-content">
-                        <a href="contact.html"> Contact us</a>
                         <a href="admin-dashboard.html">Admin login</a>
                     </div>
                 </div>
@@ -41,7 +42,7 @@
             <p style ="color:gray" class="intro-subtitle">If we can share our story with someone who responds with empathy and understanding, shame can't survive".- Brené Brown</p>
             
             <div class="intro-actions">
-                <a href="tel:+27466037070" class="button">SOS</a>
+                <a href="tel:+27466037070" class="button" id="SOS">SOS</a>
             </div>
             <!--<p style ="color:gray" class="intro-subtitle">call a counsellor</p>-->
         </div>
@@ -103,8 +104,8 @@
        
 <!--TESTIMONIALS-->
 </section> 
-<section class="testimonial-sect">
-    <div class="testimonial-container">
+<section class="testimonial-sect slideshow-container">
+    <div class="testimonial-container mySlide" >
         <h2>What Your Peers Say</h2>
 
         <p class="testimonial-quote">
@@ -113,26 +114,79 @@
 
         <a href="reviews.html" class="testimonial-btn">Read More</a>
     </div>
+
+    <div class="testimonial-container  mySlide">
+        <h2>What Your Peers Say</h2>
+
+        <p class="testimonial-quote">
+            "I learnt to no longer feel shame for being a human" - E.P
+        </p>
+
+        <a href="reviews.html" class="testimonial-btn">Read More</a>
+    </div>
+
+    <div class="testimonial-container mySlide">
+        <h2>What Your Peers Say</h2>
+
+        <p class="testimonial-quote ">
+            "The fact that you are still trying is success in my books, failure is when you stop trying" - anonymous
+        </p>
+
+        <a href="reviews.html" class="testimonial-btn">Read More</a>
+    </div>
+
+    <!--prev/nxt buttons-->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+    <!--slideshow dot indicator-->
+    <div style="text-align:center">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
 </section>
+<script src="index.js"></script>
 </body>  
+
 <!--FOOTER-->
 <footer>
+<div class = "footer-container">
+<!--DEVELOPERS-->
+    <div class = "devs">
+        <h6 style="text-align:center" >DEVELOPERS</h6>
+        <p style="text-align:center" ><i style ="color:gray">
+            Caitlin Elliott: g24e2316@campus.ru.ac.za
+            <br>Rowan Fortune: g23f9661@campus.ru.ac.za
+            <br>Ulelethu Rigala: g24r8054@campus.ru.ac.za
+            <br>Kganyiso Sediti: g23s3219@campus.ru.ac.za
+            <br>Othandwayo Myona: g22m3157@campus.ru.ac.za
+            <br>RuCOPING(c) Copyright</i>
+        </p>
+    </div>
 
-    <h6 style="text-align:center" >DEVELOPERS</h6>
-    <p style="text-align:center" ><i style ="color:gray">
-        Caitlin Elliot: g24e2316@campus.ru.ac.za
-        <br>Rowan Fortune: g23f9661@campus.ru.ac.za
-        <br>Ulelethu Rigala: g24r8054@campus.ru.ac.za
-        <br>Kganyiso Sediti: g23s3219@campus.ru.ac.za
-        <br>RuCOPING(c) Copyright</i>
-    </p>
- <!--SOCIALS-->   
+<!--CONTACT US-->
+    <div class = "contact">
+        <h6 style = "text-align:center">CONTACT US</h6>
+
+        <p><strong>Health Care Centre</strong><br>
+            Email: <a href="mailto:healthcarecentre@ru.ac.za">healthcarecentre@ru.ac.za</a><br>
+            Phone: <a href="tel:+27466038523">046 603 8523</a>
+        </p>
+
+        <p><strong>Counselling Centre</strong><br>
+            Email: <a href="mailto:counsellingcentre@ru.ac.za">counsellingcentre@ru.ac.za</a><br>
+            Phone: <a href="tel:+27466037070">046 603 7070</a>
+        </p>
+
+    </div>
+<!--SOCIALS-->   
     <div class="socials">
         <a href="https://www.instagram.com/rhodes_university/"><i class="fa-brands fa-instagram"></i></a>
         <a href="https://www.youtube.com/playlist?list=PLV9WJDAawyhbQb_DSKe3rjc9j_dOykynB"><i class="fa-brands fa-youtube"></i></a>
         <a href="https://www.facebook.com/groups/706769159431821/"><i class="fa-brands fa-facebook"></i></a>
     </div>
-    
+</div>
 </footer>
   
 </html>

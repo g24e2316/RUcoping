@@ -1,82 +1,227 @@
-body{
-    background-color: #f1e3f3;
-    padding: 30px;
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F1E3F3;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-h2{
-    text-align: center;
-    color: #f1e3f3;
-    background-color: #792eb2;
-    padding: 3%;
-    margin: -30px -30px 30px -30px;
-}
-
-a{
-    display: inline-block;
-    margin-bottom: 30px;
-    font-weight: bold;
-    color: #484041;
-}
-
-a:hover{
-    color: #792eb2;
-}
-
-section {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 0px;
-    background: #ffffff;
-    padding: 25px;
-    margin-bottom: 30px;
-    border-radius: 10px;
-}
-
-section:hover{
-    box-shadow: 10px 10px 25px rgba(67, 2, 81, 0.15);
-}
-
-section h3{
-    margin-bottom: 10px;
+/* =========================
+   TOP HEADER
+========================= */
+.top-header {
+    height: 70px;
     width: 100%;
+    background-color: #792EB2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    color: white;
+}
+
+.top-header .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #F1E3F3;
+}
+
+.hamburger {
+    font-size: 22px;
+    cursor: pointer;
+    display: block;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background-color: #792EB2;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: -240px;
+    padding-top: 80px;
+    transition: 0.3s ease;
+    z-index: 2000;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.sidebar h2 {
     text-align: center;
+    margin-bottom: 30px;
+    font-size: 18px;
 }
 
-section img
-{
-    width: 300px;
-    height: 300px;
-    padding: 2%;
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-weight: 500;
+}
+
+.sidebar a:hover {
+    background-color: #2B6CB0;
+}
+
+/* =========================
+   OVERLAY
+========================= */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    top: 0;
+    left: 0;
+    display: none;
+    z-index: 1500;
+}
+
+.overlay.active {
+    display: block;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.main-content {
+    padding: 30px;
+    transition: margin-left 0.3s ease;
+}
+
+/* Desktop layout */
+@media (min-width: 992px) {
+
+    .sidebar {
+        left: 0;
+    }
+
+    .main-content {
+        margin-left: 240px;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .overlay {
+        display: none !important;
+    }
+}
+
+/* =========================
+   COMMON ADMIN CARDS
+========================= */
+.dashboard-section {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.dashboard-section h2 {
+    color: #792EB2;
+    margin-bottom: 15px;
+}
+
+.card {
+    border: 1px solid #E0E0E0;
+    padding: 15px;
+    margin-bottom: 15px;
     border-radius: 8px;
-    object-fit: cover;
 }
 
-section ul{
-    padding-left: 18px;
-    flex: 1;
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+    padding: 7px 14px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
 }
 
-section li{
-    margin-bottom: 10px;
-    line-height: 1.7;
+.approve {
+    background-color: #4CAF50;
+    color: white;
 }
 
-@media (max-width: 768px)
-{
-    section{
-        flex-direction: column;
-        text-align: center;
+.reject {
+    background-color: #B22222;
+    color: white;
+}
+
+.respond {
+    background-color: #2B6CB0;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.95;
+}
+
+/* =========================
+   FORMS
+========================= */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #CCC;
+    margin-top: 6px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* =========================
+   APPOINTMENTS
+========================= */
+.appointment-item {
+    padding: 12px;
+    border-bottom: 1px solid #EEE;
+}
+
+.appointment-item:last-child {
+    border-bottom: none;
+}
+
+.date {
+    font-weight: bold;
+    color: #2B6CB0;
+}
+
+/* =========================
+   RESPONSIVE CONTENT FIXES
+========================= */
+@media (max-width: 768px) {
+
+    .main-content {
+        padding: 20px;
     }
 
-    section img{
-        width: 100%;
-        max-width: 350px;
-        margin: 0 auto;
-    }
-
-  section ul {
-    text-align: left;
+    .dashboard-section {
+        padding: 15px;
     }
 }

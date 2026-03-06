@@ -1,60 +1,66 @@
 /* ADMIN PAGES STYLESHEET */
 
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #F1E3F3;
-    display: flex;
-}
+            margin: 0;
+            font-family: Arial, sans-serif;
+            /* match main stylesheet */
+            background-color: #F1E3F3;
+            display: flex;
+        }
 
-:root {
-    --purple: #792EB2;
-    --dark-neutral: #484041;
-    --page-bg: #F1E3F3;
-    --blue-deep: #2B6CB0;
-    --blue-light: #66A3FF;
-}
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            background-color: #792EB2;
+            color: white;
+            height: 100vh;
+            padding-top: 20px;
+            position: fixed;
+        }
 
-/* HEADER / BANNER */
-.header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 64px;
-    background: linear-gradient(90deg, var(--purple), #5a1990);
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 20px;
-    z-index: 1000;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
-}
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
 
-.header .brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+        }
 
-.header .brand .logo {
-    font-weight: 700;
-    letter-spacing: 0.4px;
-    font-size: 18px;
-}
+        .sidebar a:hover {
+            background-color: #2B6CB0;
+        }
 
-/* make room for fixed header: adjust sidebar and main */
-.sidebar {
-    top: 64px; /* push below fixed header */
-    height: calc(100vh - 64px);
-}
+        .sidebar a.active {
+            background-color: #5e2391;
+            font-weight: bold;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 220px;
+            padding: 20px;
+            width: 100%;
+        }
+
+        header {
+            
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: #484041;
+            margin: 0;
+        }
 
 .main {
     margin-top: 64px; /* avoid being covered by header */
 }
 
-/* SIDEBAR STYLES */
+/* SIDEBAR STYLES
 .sidebar {
     width: 220px;
     background-color: #792EB2;
@@ -83,9 +89,12 @@ body {
 .sidebar a:active {
     background-color: var(--blue-light);
 }
+ 
+*/
 
 
 .main {
+    margin: 0;
     margin-left: 220px;
     padding: 20px;
     width: 100%;
@@ -93,6 +102,7 @@ body {
 
 h1 {
     color: #484041;
+    margin: 0;
 }
 
 
@@ -115,6 +125,14 @@ h1 {
     font-size: 14px;
 }
 
+.button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 6px;
+    font-size: 14px;
+}
 .approve {
     background-color: #4CAF50;
     color: white;
@@ -124,7 +142,16 @@ h1 {
     background-color: #B22222;
     color: white;
 }
+
+.cancel-btn {
+    background-color: #B22222;
+    color: white;
+}
 .respond {
+            background-color: #2B6CB0;
+            color: white;
+        }
+.complete-btn {
             background-color: #2B6CB0;
             color: white;
         }
